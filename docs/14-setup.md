@@ -12,7 +12,7 @@
 ## Клонування та залежності
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/meleudas/finance-tracker.git
 cd finance-tracker
 npm install
 ```
