@@ -10,7 +10,7 @@
 ## Локальне середовище
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/meleudas/finance-tracker.git
 cd finance-tracker
 cp .env.example .env
 npm install

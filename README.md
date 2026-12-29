@@ -4,14 +4,14 @@
 
 ## Статус
 
-[![CI](https://img.shields.io/badge/CI-GitHub_Actions-informational)](#)
-[![Node](https://img.shields.io/badge/node-%3E%3D20-success)](#)
-[![License](https://img.shields.io/badge/license-MIT-blue)](#)
+[![CI](https://github.com/meleudas/finance-tracker/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/meleudas/finance-tracker/actions/workflows/ci.yml)
+[![Node](https://img.shields.io/badge/node-%3E%3D20.19-success)](package.json)
+[![License](https://img.shields.io/badge/license-MIT-blue)](#ліцензія)
 
 ## Швидкий старт
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/meleudas/finance-tracker.git
 cd finance-tracker
 cp .env.example .env
 npm install
